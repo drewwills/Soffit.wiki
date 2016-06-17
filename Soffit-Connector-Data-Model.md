@@ -26,7 +26,7 @@
     * User
         * Username
         * Attributes (Map\<String,List\<String>>)
-        * Roles (List\<Role>)
+        * Roles (Set\<Role>)
             * Id (String)
             * Name (String)
         * Session
