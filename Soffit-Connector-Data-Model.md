@@ -44,6 +44,6 @@
         * FName (String)
         * Description (String)
         * Timeout (int)
-        * Categories (List\<String>)
+        * Categories (Set\<String>)
         * Parameters (Map\<String,String>)
 
