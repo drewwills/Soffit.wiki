@@ -45,5 +45,5 @@
         * Description (String)
         * Timeout (int)
         * Categories (Set\<String>)
-        * Parameters (Map\<String,String>)
+        * Parameters (Map\<String,List\<String>>)
 
