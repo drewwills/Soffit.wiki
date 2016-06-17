@@ -1,6 +1,6 @@
 ## Proposal [WiP] -- Create the following POJOs for JSON serialization and POST to the serviceUrl
 
-* Bundle
+* Payload
     * Request
         * Etag (String)
         * Attributes (Map\<String,Object>)
