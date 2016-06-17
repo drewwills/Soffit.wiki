@@ -31,12 +31,12 @@
             * Name (String)
         * Session
             * CreationTime (long)
-            * MaxInactiveInterval
+            * MaxInactiveInterval (int)
             * Attributes (Map\<String,Object>)
     * Context
         * Attributes (Map\<String,Object>)
-        * ContainerRuntimeOptions (List\<String>)
-        * getInitParameters (List\<String>)
+        * ContainerRuntimeOptions (Set\<String>)
+        * getInitParameters (Map\<String,String>)
         * ServerInfo (String)
     * Definition
         * Title (String)
