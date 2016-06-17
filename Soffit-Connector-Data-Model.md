@@ -5,13 +5,13 @@
         * Etag (String)
         * Attributes (Map\<String,Object>)
         * AuthType (String)
-        * PreferredLocale
-        * SupportedLocales
+        * PreferredLocale (Locale)
+        * SupportedLocales (List<Locale>)
         * Parameters (Map\<String,List\<String>>)
         * PortalInfo (String)
-        * SupportedPortletModes
-        * SupportedWindowStates
-        * PortletMode (String)
+        * SupportedModes (Set<String>)
+        * SupportedWindowStates (Set<String>)
+        * Mode (String)
         * Preferences (Map\<String,List\<String>>)
         * Properties (Map\<String,List\<String>>)
         * Scheme (String)
@@ -20,10 +20,9 @@
         * WindowId (String)
         * WindowState (String)
         * Secure (boolean)        
-    * Response
-        * Namespace (String)
         * PreferredContentType (String)
         * SupportedContentTypes List\<String>
+        * Namespace (String)
     * User
         * Username
         * Attributes (Map\<String,List\<String>>)
