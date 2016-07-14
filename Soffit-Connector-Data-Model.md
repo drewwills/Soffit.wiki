@@ -3,7 +3,6 @@
 * Payload
     * Request
         * Etag (String)
-        * Attributes (Map\<String,Object>)
         * AuthType (String)
         * PreferredLocale (Locale)
         * SupportedLocales (List<Locale>)
@@ -32,9 +31,7 @@
         * Session
             * CreationTime (long)
             * MaxInactiveInterval (int)
-            * Attributes (Map\<String,Object>)
     * Context
-        * Attributes (Map\<String,Object>)
         * ContainerRuntimeOptions (Set\<String>)
         * getInitParameters (Map\<String,String>)
         * ServerInfo (String)
